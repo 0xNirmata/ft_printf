@@ -1,6 +1,4 @@
 #include "ft_printf.h"
-#include <stdio.h>
-#include <limits.h>
 
 static int	handle_format(const char *str, int *count, va_list args, int i)
 {
@@ -46,13 +44,4 @@ int	ft_printf(const char *format, ...)
 	parse_arguments(format, &count_char, args);
 	va_end(args);
 	return (count_char);
-}
-
-int	main(void)
-{
-	long	test;
-
-	printf("Taille de renvois: %d \n", printf("Test adresse: %p \n", 0));
-	printf("Taille de renvois: %d \n", ft_printf("Test adresse: %p \n", 0));
-	return (0);
 }

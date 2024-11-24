@@ -1,5 +1,4 @@
 #include "ft_printf.h"
-#include <stdio.h>
 
 int	pf_putchar(char c)
 {
@@ -49,7 +48,7 @@ void	pf_puthex(char c, int *count, unsigned long n)
 {
 	int		i;
 	int		tmp;
-	char	result[50];
+	char	result[256];
 
 	i = 0;
 	if (n == 0)
